@@ -32,7 +32,7 @@ draft: false
 
 **为什么重要：** S-400 是七年来美土防务关系的核心症结，其离境是北约内部防空体系与对俄军售格局的实质变化；但去向不明、证明程序未走完，交付仍非板上钉钉。**后续看点：** 系统最终去向与俄方是否同意转让，美方证明与国会反应，以及 KAAN 发动机谈判。
 
-*来源：[美联社报道，2026-12-30](https://aperture.imds.tv/news/read/article/the_associated_press-turkey_says_its_russian_s400s_have_left_the_countr-ap/vendor/The Associated Press)；[Breaking Defense，2026-12-30](https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/)*
+*来源：[美联社报道，2026-12-30](https://aperture.imds.tv/news/read/article/the_associated_press-turkey_says_its_russian_s400s_have_left_the_countr-ap/vendor/The%20Associated%20Press)；[Breaking Defense，2026-12-30](https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/)*
 
 ### 胡塞武装警告七座沙特红海港口，吉赞油轮遭不明投射物击中
 
